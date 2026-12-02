@@ -5,7 +5,7 @@
 Summary:	C++ Library Absolutely Wonderful 
 Name:		libclaw
 Version:	1.7.4
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
 URL:		https://libclaw.sourceforge.net/
