@@ -19,6 +19,7 @@ BuildRequires:	boost-devel
 BuildRequires:	jpeg-devel
 BuildRequires:	libpng-devel
 BuildRequires:	doxygen
+BuildRequires:	make
 
 %description
 CLAW is a C++ Library Absolutely Wonderful providing useful classes 
