@@ -38,15 +38,4 @@ diff -up libclaw-1.7.4/claw/impl/rectangle.tpp.omv~ libclaw-1.7.4/claw/impl/rect
  } // rectangle::cast_value_type_to()
  
  /*----------------------------------------------------------------------------*/
-diff -up libclaw-1.7.4/CMakeLists.txt.omv~ libclaw-1.7.4/CMakeLists.txt
---- libclaw-1.7.4/CMakeLists.txt.omv~	2022-09-27 17:45:37.774034265 +0200
-+++ libclaw-1.7.4/CMakeLists.txt	2022-09-27 17:47:17.962634030 +0200
-@@ -204,6 +204,8 @@ add_library( claw_graphic SHARED ${CLAW_
- add_library( claw_graphic-static STATIC ${CLAW_GRAPHIC_SOURCES} )
- target_link_libraries(claw_graphic ${CLAW_GRAPHIC_LIBRARIES})
  
-+set_source_files_properties(${CLAW_CODE_DIR}tween/single_tweener.cpp PROPERTIES COMPILE_OPTIONS "-std=c++03")
-+
- # tween
- set( CLAW_TWEEN_SOURCES
-   ${CLAW_CODE_DIR}tween/base_tweener.cpp
