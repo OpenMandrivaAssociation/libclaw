@@ -14,6 +14,12 @@ Patch0:		libclaw-1.7.0-libdir.patch
 Patch1:		libclaw-1.7.0-zlib.patch
 Patch2:		libclaw-1.6.1-nostrip.patch
 Patch3:		libclaw-1.7.4-compile.patch
+# Postfix ++(this) is not an assignable expression. The tween callback
+# receives the new value by value, so it cannot bind a double&.
+# BUILD_SHARED_LIBS turns an untyped add_library() into a shared library,
+# so claw_application-static replaced libclaw_application.so and did not
+# link the logger.
+Patch4:		libclaw-1.7.4-clang.patch
 BuildRequires:	cmake
 BuildRequires:	boost-devel
 BuildRequires:	jpeg-devel
