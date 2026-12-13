@@ -25,6 +25,8 @@ BuildRequires:	boost-devel
 BuildRequires:	jpeg-devel
 BuildRequires:	libpng-devel
 BuildRequires:	doxygen
+# Without msgfmt the French catalog is skipped, and find-lang then fails.
+BuildRequires:	gettext
 BuildRequires:	make
 
 %description
